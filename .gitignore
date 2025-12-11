@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Output files
+*_output/
+error_log.txt
+
+# Whisper models (large files)
+whisper_models/
+_internal/
+
+# ffmpeg (if included locally)
+ffmpeg/
+
+# LLM config (contains API key)
+llm_config.json
+
+# System / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build files
+build/
+dist/
+*.spec

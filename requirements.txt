@@ -1,0 +1,8 @@
+faster-whisper>=1.0.0
+tqdm>=4.66.0
+openai>=1.0.0
+
+# 注意：
+# PyTorch 版本需要根据你的 CUDA / CPU 环境自行选择安装方式。
+# 建议用户参考 https://pytorch.org/get-started/locally/
+# 比如常见的 CPU 版可以在 README 中另外写安装命令，而不是直接写死在 requirements.txt 里。
